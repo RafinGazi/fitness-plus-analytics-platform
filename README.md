@@ -120,3 +120,31 @@ The proposed analytics platform would enable:
 - Stronger executive visibility into growth metrics  
 
 This project demonstrates how analytics can bridge strategy and execution when aligned with stakeholder needs.
+
+## Dashboard Visualisations
+
+### Executive Dashboard
+Shows high-level KPIs for leadership including revenue growth, return rate, category performance, and a 60-day sales forecast to support strategic planning.
+
+![Executive Dashboard](dashboards/executive_dashboard.png)
+
+---
+
+### Data Operations Dashboard
+Monitors data quality and reliability across source systems. Tracks schema validation errors, error trends, and last data synchronisation timestamps to ensure trustworthy reporting.
+
+![Data Operations Dashboard](dashboards/data_operations_dashboard.png)
+
+---
+
+### Campaign & Customer Insights Dashboard
+Analyses marketing campaign performance and customer behaviour. Includes conversion rates by demographic segments, lifetime value (LTV) segmentation, and the relationship between feedback, returns, and product sales.
+
+![Campaign Dashboard](dashboards/campaign_customer_dashboard.png)
+
+---
+
+### Influencer & Product Performance Dashboard
+Tracks influencer campaign effectiveness and product performance insights. Includes click-to-conversion tracking, top influencer identification, and product recommendation analysis.
+
+![Influencer Dashboard](dashboards/influencer_dashboard.png)
